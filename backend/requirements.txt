@@ -1,0 +1,15 @@
+fastapi==0.115.4
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+redis==5.0.8
+orjson==3.10.7
+watchfiles==0.24.0
+accelerate==0.34.2
+diffusers==0.31.0
+transformers==4.45.2
+torch==2.4.1+cu121
+torchvision==0.19.1+cu121
+xformers==0.0.28.post3
+Pillow==10.4.0
+numpy==1.26.4
